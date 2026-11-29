@@ -1,0 +1,146 @@
+{
+  "description": "Starter bank: 12 questions across Python, math, and science.",
+  "name": "Sample bank",
+  "questions": [
+    {
+      "correct_index": 1,
+      "explanation": "len() counts characters: h, e, l, l, o is 5.",
+      "id": "py-01",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "0"
+      ],
+      "text": "What does len('hello') return in Python?",
+      "topic": "python",
+      "type": "multiple_choice"
+    },
+    {
+      "correct_index": 1,
+      "explanation": "Functions are defined with def; lambda creates anonymous functions.",
+      "id": "py-02",
+      "options": [
+        "func",
+        "def",
+        "function",
+        "lambda"
+      ],
+      "text": "Which keyword defines a function in Python?",
+      "topic": "python",
+      "type": "multiple_choice"
+    },
+    {
+      "correct_index": 0,
+      "explanation": "You can change list items in place; tuples cannot be changed after creation.",
+      "id": "py-03",
+      "text": "In Python, lists are mutable but tuples are immutable.",
+      "topic": "python",
+      "type": "true_false"
+    },
+    {
+      "accepted_answers": [
+        "len"
+      ],
+      "explanation": "len() returns the length of a string, list, tuple, dict, or set.",
+      "id": "py-04",
+      "text": "Which built-in Python function returns the number of items in a container?",
+      "topic": "python",
+      "type": "short_answer"
+    },
+    {
+      "correct_index": 1,
+      "explanation": "7 x 8 = 56.",
+      "id": "ma-01",
+      "options": [
+        "54",
+        "56",
+        "48",
+        "64"
+      ],
+      "text": "What is 7 x 8?",
+      "topic": "math",
+      "type": "multiple_choice"
+    },
+    {
+      "correct_index": 1,
+      "explanation": "12 x 12 = 144.",
+      "id": "ma-02",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "text": "What is the square root of 144?",
+      "topic": "math",
+      "type": "multiple_choice"
+    },
+    {
+      "correct_index": 0,
+      "explanation": "17 has no divisors other than 1 and itself.",
+      "id": "ma-03",
+      "text": "The number 17 is a prime number.",
+      "topic": "math",
+      "type": "true_false"
+    },
+    {
+      "accepted_answers": [
+        "3.14"
+      ],
+      "explanation": "pi = 3.14159..., which rounds to 3.14.",
+      "id": "ma-04",
+      "text": "What is the value of pi rounded to two decimal places?",
+      "topic": "math",
+      "type": "short_answer"
+    },
+    {
+      "correct_index": 2,
+      "explanation": "Mars looks red because of iron oxide (rust) on its surface.",
+      "id": "sc-01",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Mars",
+        "Saturn"
+      ],
+      "text": "Which planet is known as the Red Planet?",
+      "topic": "science",
+      "type": "multiple_choice"
+    },
+    {
+      "correct_index": 2,
+      "explanation": "A water molecule has two hydrogen atoms and one oxygen atom: H2O.",
+      "id": "sc-02",
+      "options": [
+        "CO2",
+        "O2",
+        "H2O",
+        "NaCl"
+      ],
+      "text": "What is the chemical symbol for water?",
+      "topic": "science",
+      "type": "multiple_choice"
+    },
+    {
+      "correct_index": 0,
+      "explanation": "Earth completes one orbit around the Sun in about 365.25 days.",
+      "id": "sc-03",
+      "text": "The Earth revolves around the Sun.",
+      "topic": "science",
+      "type": "true_false"
+    },
+    {
+      "accepted_answers": [
+        "carbon dioxide",
+        "CO2",
+        "co2"
+      ],
+      "explanation": "Plants take in carbon dioxide (CO2) and release oxygen during photosynthesis.",
+      "id": "sc-04",
+      "text": "What gas do plants absorb from the air for photosynthesis?",
+      "topic": "science",
+      "type": "short_answer"
+    }
+  ]
+}
